@@ -1,0 +1,19 @@
+{
+  "client_id": "https://diopapps.github.io/editsocial-app/cliente.json",
+  "client_name": "Edit Social",
+  "client_uri": "https://diopapps.github.io/editsocial-app/",
+  "logo_uri": "https://diopapps.github.io/editsocial-app/logo.png",
+  "redirect_uris": [
+    "http://127.0.0.1/oauth/volta",
+    "http://localhost/oauth/volta"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "application_type": "native",
+  "token_endpoint_auth_method": "none"
+}
